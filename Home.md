@@ -10,4 +10,6 @@ One thing to keep in mind is that after each time a player moves (N - E - S - W)
 
 Assuming we choose a fictional storyline - We must have an initial prompt explaining movement and beginning the adventure, and also determining starting items, character stats, and other initial things 
 
+##Historical 
+
 #Character/s

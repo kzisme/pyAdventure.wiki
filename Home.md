@@ -16,7 +16,14 @@ This can be filled in later
 ##Fictional 
 For now our first storyline will start off with a thief trying to survive in the old city of "CITY NAME".
 
-
 #Character/s
 Characters could be broken down into classes - ie: thief, wizard, warrior, archer
+
+##Available Classes
+*Thief
+*Wizard
+*Warrior 
+*Archer
+
+
 

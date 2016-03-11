@@ -9,7 +9,7 @@ One thing to keep in mind is that after each time a player moves (N - E - S - W)
 We must have an initial prompt explaining movement and beginning the adventure, and also determining starting items, character stats, and other initial things.
 
 ##Fictional 
-For now our first storyline will start off with a thief trying to survive in the old city of "CITY NAME".
+For now our first storyline will start off with a thief trying to survive in the old city of Algernon.
 
 #Character/s
 Characters could be broken down into classes - ie: thief, wizard, warrior, archer
